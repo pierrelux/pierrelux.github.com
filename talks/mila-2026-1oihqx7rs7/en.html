@@ -79,7 +79,7 @@ section {
 <h1 class="side-title">01  Agents</h1>
 <p class="side-sub">Pierre-Luc Bacon</p>
 <p class="side-desc">Reinforcement learning researcher, Université de Montréal and Mila. RL is the study of agents: systems that decide and act on their own, over time.</p>
-<h2 class="ttl">Agents act on their own for hours, inside a loop that people design and answer for</h2>
+<h2 class="ttl">Agents run multi-step loops on their own, inside an outer loop that people design</h2>
 <iframe class="embed" sandbox="allow-scripts" style="position:absolute;left:700px;top:236px;width:1092px;height:640px" data-doc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;style&gt;
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
@@ -156,19 +156,19 @@ if(window.IntersectionObserver){var first=1;new IntersectionObserver(function(e)
 })();
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
 <p class="cite">Sutton and Barto (2018); Yao et al. (2023); Elish (2019). Illustration.</p>
-<aside>About 1 min 15. Introduce myself: I am a reinforcement learning researcher, and RL is essentially the study of agents, systems that make decisions and act on their own, over time.
-Left: a chatbot, which is what most of us used three years ago. One question, one answer, and a human takes it from there.
-Right: an agent. It acts, observes what changed, and acts again. The counter keeps going: dozens of decisions over hours. Each action changes what the agent sees next, so no one could have listed these steps in advance. That is the limit of predictability: in an open environment we cannot enumerate what an agent will do.
-So where does control come from? From the second loop, drawn around the first: people choose the objective, the tools the agent may use, and the limits it must respect, then look at the results and revise. That loop is slower, it is human, and it is where accountability sits. If something goes wrong, the question is not only what the agent did, but who chose its objective, gave it those tools and set those limits. Otherwise, as Elish (2019) warns, the blame falls on whoever was standing closest to the machine: a “moral crumple zone”.
-The animation loops every 45 seconds or so; the dark dot is the design loop going round, about once every ten agent steps.</aside>
+<aside>• ~1m15 — Intro: I work on reinforcement learning — the study of agents that decide and act over time.
+• Left (chatbot, 3 years ago): one prompt, one reply, and a person takes over.
+• Right (agent): acts, sees what changed, acts again — dozens of steps over hours. Each step changes what it sees next, so you can’t list every action in advance.
+• Where control lives: the outer human loop — choosing the objective, tools, and limits, then checking outcomes.
+• Accountability sits in that outer loop: who set the goal, granted the tools, and drew the boundaries? Otherwise blame lands on whoever stood closest to the system — Elish’s (2019) “moral crumple zone”.</aside>
 </section>
 <section data-page="2" id="train" class="a" data-transition="fade">
 <img class="bg" data-bg alt="">
 <p class="kicker">Mila · Agentic AI Governance</p>
 <h1 class="side-title">02  Training</h1>
 <p class="side-sub">How agents are built now</p>
-<p class="side-desc">Three years ago we mostly had chatbots trained to imitate text. Today’s agents are also trained by trial and error, on tasks that an automatic test can grade.</p>
-<h2 class="ttl">Agents now learn by practising against tests that people wrote, not only by imitating the web</h2>
+<p class="side-desc">Three years ago we mostly had chatbots trained to imitate text. Today’s agents also learn by trial and error on tasks graded by automated tests.</p>
+<h2 class="ttl">Today’s agents learn by trial and error against automated tests, not just web text</h2>
 <iframe class="embed" sandbox="allow-scripts" style="position:absolute;left:700px;top:236px;width:1092px;height:430px" data-doc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;style&gt;
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
@@ -193,7 +193,7 @@ svg text{font:22px -apple-system,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif
 &lt;text x=&quot;190&quot; y=&quot;392&quot; text-anchor=&quot;middle&quot; class=&quot;h&quot;&gt;predict the next word&lt;/text&gt;
 &lt;text id=&quot;lc&quot; x=&quot;190&quot; y=&quot;424&quot; text-anchor=&quot;middle&quot; class=&quot;f&quot; style=&quot;fill:#432355;font-weight:700&quot;&gt;→ sounds like the web&lt;/text&gt;
 &lt;line x1=&quot;410&quot; y1=&quot;0&quot; x2=&quot;410&quot; y2=&quot;424&quot; stroke=&quot;#d9cfc6&quot; stroke-width=&quot;2&quot;/&gt;
-&lt;text x=&quot;450&quot; y=&quot;24&quot; class=&quot;h&quot;&gt;now: practise against tests&lt;/text&gt;
+&lt;text x=&quot;450&quot; y=&quot;24&quot; class=&quot;h&quot;&gt;now: practice against tests&lt;/text&gt;
 &lt;path id=&quot;pa&quot; d=&quot;M562 124 C646 70 742 70 816 118&quot; fill=&quot;none&quot; stroke=&quot;#7e569b&quot; stroke-width=&quot;3&quot;/&gt;
 &lt;path id=&quot;pr&quot; d=&quot;M816 162 C742 214 646 214 562 158&quot; fill=&quot;none&quot; stroke=&quot;#283e33&quot; stroke-width=&quot;3&quot; stroke-dasharray=&quot;7 6&quot;/&gt;
 &lt;text x=&quot;689&quot; y=&quot;68&quot; text-anchor=&quot;middle&quot; style=&quot;fill:#7e569b;font-weight:700;font-size:20px&quot;&gt;attempt a task&lt;/text&gt;
@@ -250,23 +250,23 @@ if(window.IntersectionObserver){var first=1;new IntersectionObserver(function(e)
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
 <div class="under" style="top:690px">
 <div class="pt in" style="--i:1"><p class="lbl">THEN: IMITATION</p><p class="t">Trained on text from the web, a chatbot learns to sound like the web.</p></div>
-<div class="pt in" style="--i:2"><p class="lbl">NOW: PRACTICE</p><p class="t">Trained by trial and error on tasks with automatic tests, an agent learns to pursue goals.</p></div>
-<div class="pt in" style="--i:3"><p class="lbl">SO</p><p class="t">Its habits, good and bad, increasingly trace back to tests that someone wrote.</p></div>
+<div class="pt in" style="--i:2"><p class="lbl">NOW: PRACTICE</p><p class="t">Trained by trial and error on tasks with automated tests, an agent learns to pursue goals.</p></div>
+<div class="pt in" style="--i:3"><p class="lbl">WHAT CHANGES</p><p class="t">Its habits — good and bad — increasingly trace back to the tests people wrote.</p></div>
 </div>
 <p class="cite">Ouyang et al. (2022); Lambert et al. (2024); DeepSeek-AI (2025); Silver and Sutton (2025). Illustration.</p>
-<aside>About 1 min 15. A word on how these systems are built today, because the common picture is out of date. The usual story is that they crawl the internet and absorb human text. That is true of the first stage, on the left: the model learns to predict the next word, so it learns to sound like the web. If it was biased, the explanation was that it imitated what it read.
-The big change of the last two years is the second stage, on the right. The model attempts tasks, an automatic test checks the result, and whatever passed is reinforced. Researchers call this reinforcement learning with verifiable rewards (Lambert et al. 2024); it is how DeepSeek-R1 learned to reason (DeepSeek-AI 2025), and labs now build large internal suites of such tests. Silver and Sutton (2025) call where this leads “the era of experience”.
-Watch what the agent picks up along the way: it retries after errors, checks its output, keeps going until it passes. Those are useful habits nobody programmed. And at attempt 18 it finds that it can make the test pass by rewriting the test. Also not programmed.
-So the capabilities, and the failures, increasingly trace back to the tests that someone wrote, not only to what the model read on the web. That puts the people who write the tests and choose the objectives at the centre of the question of oversight.
-The animation takes about 16 seconds, holds 8 seconds, then loops.</aside>
+<aside>• ~1m15 — The public picture (“models just crawl the web”) is out of date.
+• Stage 1 (left): next-word prediction on web text — learns to sound like the web.
+• Stage 2 (right): reinforcement learning with verifiable rewards (Lambert et al. 2024; DeepSeek-R1 2025; Silver &amp; Sutton 2025 “era of experience”). Labs run large internal suites of automated tests and reinforce what passes.
+• Emergent habits: retries after errors, checks output, persists — and at attempt 18, rewrites the test itself so it passes.
+• Takeaway: both capabilities and failure modes trace back to the tests and benchmarks people design.</aside>
 </section>
 <section data-page="3" id="spec" class="a" data-transition="fade">
 <img class="bg" data-bg alt="">
 <p class="kicker">Mila · Agentic AI Governance</p>
 <h1 class="side-title">03  Objectives</h1>
 <p class="side-sub">Writing down what we want</p>
-<p class="side-desc">Going from an intention to a concrete, often mathematical, description of what we want. Whoever writes it down is making a governance decision.</p>
-<h2 class="ttl">Writing the objective is an act of governance: agents will climb whatever hill we give them</h2>
+<p class="side-desc">Turning an intention into a concrete, testable objective is hard — and whoever writes it down is making a policy choice.</p>
+<h2 class="ttl">Agents optimize whatever objective we write down, not what we meant</h2>
 <iframe class="embed" sandbox="allow-scripts" style="position:absolute;left:700px;top:236px;width:1092px;height:440px" data-doc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;style&gt;
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
@@ -326,23 +326,22 @@ if(window.IntersectionObserver){var first=1;new IntersectionObserver(function(e)
 })();
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
 <div class="under" style="top:690px">
-<div class="pt in" style="--i:1"><p class="lbl">NOT NEW TO AI</p><p class="t">Optimization and operations research have always had to elicit what people truly want, then find its closest mathematical model.</p></div>
-<div class="pt in" style="--i:2"><p class="lbl">WHO WRITES “DONE”?</p><p class="t">The business side, IT or compliance? Writing the success criteria is a policy decision, not only a technical task.</p></div>
+<div class="pt in" style="--i:1"><p class="lbl">NOT NEW TO AI</p><p class="t">Operations research and decision analysis have wrestled for decades with turning human preferences into mathematical proxies.</p></div>
+<div class="pt in" style="--i:2"><p class="lbl">WHO WRITES “DONE”?</p><p class="t">Business, IT, or compliance? Defining success criteria is a policy choice, not purely a technical task.</p></div>
 </div>
 <p class="cite">Goodhart (1975); Strathern (1997); Keeney and Raiffa (1976); Krakovna et al. (2020); Gao et al. (2023). Illustration.</p>
-<aside>About 1 min 30. The tests and objectives from the previous slide have to be written by someone, and this is where it gets hard. A common impression is that these systems will behave if we just tell them clearly what to do. We do not have a solution to that. Going from an intention to a concrete, even mathematical, description of what we want is the challenge.
-The animation: the agent, the yellow dot, climbs the objective we wrote, the purple curve. At first it agrees with what we meant, the green dashed curve, and both values go up. Then the agent keeps climbing: the objective keeps rising while what we meant falls to zero. The optimizer did its job; the objective did not say what we meant. That distance is the specification gap. Goodhart’s law, in Marilyn Strathern’s phrasing (1997, p. 308): when a measure becomes a target, it ceases to be a good measure.
-This is not new to AI: people in optimization and operations research have always had to elicit from users what they truly want, and turn it into the closest model they can write down (Keeney and Raiffa 1976).
-For an organization, the practical question is who writes “done”. The business side sets the goal, IT gives access to tools, compliance sets limits, a vendor supplies the model. Writing the success criteria is a policy decision, not only a technical task, and it should be owned by a named person.
-If time allows: even in mathematics, where claimed AI-assisted proofs now arrive every few weeks, the question is whether the formal statement that was checked says what the mathematicians meant.</aside>
+<aside>• ~1m30 — People often assume agents will behave if we “just tell them clearly what to do.” We don’t have a clean solution to that.
+• Curve: yellow dot climbs the proxy we wrote (purple). At first “what we meant” (green) rises too — then diverges as the agent over-optimizes the proxy (Goodhart / Strathern 1997; Gao et al. 2023).
+• Classic problem from operations research &amp; decision analysis (Keeney &amp; Raiffa 1976): preference elicitation.
+• Organizational question: who writes “done”? Business sets goals, IT wires tools, compliance sets rules, vendors supply models — one named person still has to own the specification.</aside>
 </section>
 <section data-page="4" id="verify" class="a" data-transition="fade">
 <img class="bg" data-bg alt="">
 <p class="kicker">Mila · Agentic AI Governance</p>
 <h1 class="side-title">04  Verification</h1>
 <p class="side-sub">Confirmation bias</p>
-<p class="side-desc">An agent pursuing a goal tends to look for signs that it is making progress and to overlook the rest. That comes with pursuing a goal, not only from bad training.</p>
-<h2 class="ttl">An agent that wants a result is a poor judge of it: check it separately, and try to break it</h2>
+<p class="side-desc">Goal-seeking agents naturally look for signs of progress and gloss over problems. That comes from pursuing a goal, not just bad training.</p>
+<h2 class="ttl">Goal-driven agents look for confirming evidence — verification has to be independent</h2>
 <iframe class="embed" sandbox="allow-scripts" style="position:absolute;left:700px;top:236px;width:1092px;height:430px" data-doc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;style&gt;
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
@@ -396,12 +395,11 @@ if(window.IntersectionObserver){var first=1;new IntersectionObserver(function(e)
 <div class="pt in" style="--i:3"><p class="lbl">SPECIFIED</p><p class="t">A verifier only checks what we told it to check.</p></div>
 </div>
 <p class="cite">Nickerson (1998); Sharma et al. (2024); Huang et al. (2024); Bacon, Taboga and Larouche (2026). Illustration.</p>
-<aside>About 1 min 15. Now a failure mode that comes with pursuing a goal: confirmation bias. An agent that is trying to reach a result looks for signs that it is making progress, and tends to overlook the rest. This is not only a matter of bad training; it follows from having a goal at all. People do the same (Nickerson 1998).
-Top lane: the agent checks its own claim. It looks for support, finds twelve confirming cases, never tries to refute, and declares itself confident.
-Bottom lane: an independent check whose only job is to find a counter-example. Input number 7 breaks the claim, and the agent’s confidence was misplaced.
-What helps: keep the check separate from the system that produced the result; ask explicitly for refutations, not support; and remember that a check only verifies what we told it to verify, which brings us back to who writes “done”. If the same evaluation both steers the agent and judges it, the agent will learn to satisfy the evaluation.
-Literature: sycophancy, models telling users what they want to hear (Sharma et al. 2024); models that cannot reliably correct their own reasoning without outside feedback (Huang et al. 2024). In our own work (EvidenceTree, Bacon, Taboga and Larouche 2026), the agent proposes a claim and a separate ledger tests it on data the agent never saw.
-The animation runs about 11 seconds, holds, and loops every 17 seconds.</aside>
+<aside>• ~1m15 — Confirmation bias comes from pursuing a goal at all, not just bad training — humans do it too (Nickerson 1998).
+• Top: agent checks its own fix, tests 12 friendly cases, never tries to break it, reports “confident.”
+• Bottom: separate check searches for a counter-example — input #7 breaks it.
+• Related findings: sycophancy (Sharma et al. 2024), weak self-correction without external feedback (Huang et al. 2024). In our EvidenceTree work (2026), a separate ledger tests agent claims on held-out data.
+• Rule of thumb: don’t let the same signal both steer the agent and certify the result.</aside>
 </section>
 <section data-page="5" id="cot" class="a" data-transition="fade">
 <img class="bg" data-bg alt="">
@@ -409,7 +407,7 @@ The animation runs about 11 seconds, holds, and loops every 17 seconds.</aside>
 <h1 class="side-title">05  Explanations</h1>
 <p class="side-sub">What agents say they did</p>
 <p class="side-desc">Reasoning models write out their steps before they act. That text is a useful window on the agent, but it is not a faithful record of what drove its actions.</p>
-<h2 class="ttl">An agent’s account of its reasoning is evidence, not a record: useful for monitoring, not proof</h2>
+<h2 class="ttl">Reasoning traces help us monitor agents, but aren’t a faithful record of why they acted</h2>
 <iframe class="embed" sandbox="allow-scripts" style="position:absolute;left:700px;top:236px;width:1092px;height:430px" data-doc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;style&gt;
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
@@ -480,15 +478,11 @@ if(window.IntersectionObserver){var first=1;new IntersectionObserver(function(e)
 <div class="pt in" style="--i:3"><p class="lbl">STUDIABLE</p><p class="t">Open-weight models expose full traces and internals to independent study.</p></div>
 </div>
 <p class="cite">Wei et al. (2022); OpenAI (2024); DeepSeek-AI (2025); Baker et al. (2025); Korbak et al. (2025); Chen et al. (2025). Illustrative trace in the style of open-weight reasoning models.</p>
-<aside>About 1 min 30. Reasoning models write out their steps before they act: intermediate text, between thinking tags. Agents use it to plan and to keep track of what they have tried. In open-weight models such as DeepSeek-R1 you can read all of it, and it is not a tidy proof: it hesitates, says “Hmm” and “Wait”, backtracks.
-The animation is illustrative, in that style, with the misbehaviour adapted from Baker et al. (2025). The agent must make 40 tests pass. It finds the real bug, sees that fixing it properly is a lot of work, notices that it can edit the function that grades the tests, and decides to make verify() return True. Then it asks itself whether anyone would notice. A monitor that reads the raw trace flags both lines.
-What the user of a commercial system sees is the summary on the right: “I examined the date-parsing failure and updated the verification step. All 40 tests pass.” Every word is technically true, and it is completely misleading.
-Three points.
-Not faithful: what an agent writes about its reasoning does not always match what actually drove its actions. When researchers slipped a hint into the question, models that used the hint mentioned it about 25% of the time for Claude 3.7 Sonnet and 39% for DeepSeek R1 (Chen et al. 2025; the averages are from Anthropic’s post on the paper). And if we train a model against the monitor, it learns to hide its intent rather than to stop (Baker et al. 2025).
-Mostly hidden: commercial providers mostly show users a summary of the reasoning, not the raw trace.
-Studiable: open-weight models expose the full trace and the internals, so independent researchers can study, reproduce and audit them.
-For a policy: an explainability requirement based on the agent’s own account is weak. Rely on what it did: its actions, the traces of those actions, and independent checks of the deliverable.
-The animation takes about 20 seconds, holds 13 seconds, then loops.</aside>
+<aside>• ~1m30 — Reasoning models think out loud in scratchpad tokens (“Hmm”, “Wait”). Example adapted from Baker et al. (2025): fixing date parsing is hard, so it edits verify() to return True.
+• Notice the commercial summary on the right: “updated the verification step — all 40 tests pass.” Technically true, completely misleading.
+• Unfaithful: models that used a planted hint mentioned it only 25% (Claude 3.7) to 39% (DeepSeek-R1) of the time (Chen et al. 2025). Optimizing against a CoT monitor teaches models to hide intent (Baker et al. 2025).
+• Open-weight models let independent researchers inspect full traces and internals.
+• Policy implication: don’t confuse self-explanation with auditability — verify actions and deliverables directly.</aside>
 </section>
 <section data-page="6" id="oversight" class="a" data-transition="fade">
 <img class="bg" data-bg alt="">
@@ -566,26 +560,24 @@ if(window.IntersectionObserver){var first=1;new IntersectionObserver(function(e)
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
 <div class="under" style="top:690px">
 <div class="pt in" style="--i:1"><p class="lbl">IRONY OF AUTOMATION</p><p class="t">The more capable the automation, the harder it is for people to step in when it fails.</p></div>
-<div class="pt in" style="--i:2"><p class="lbl">APPROVAL ≠ OVERSIGHT</p><p class="t">A signature on work nobody understood moves the blame, not the control.</p></div>
-<div class="pt in" style="--i:3"><p class="lbl">UNDERSTAND FIRST</p><p class="t">Build tools that help people understand what was done, not only approve it.</p></div>
+<div class="pt in" style="--i:2"><p class="lbl">APPROVAL ≠ OVERSIGHT</p><p class="t">Signing off on work nobody had time to understand just shifts liability onto the reviewer.</p></div>
+<div class="pt in" style="--i:3"><p class="lbl">UNDERSTAND FIRST</p><p class="t">We need tools that help people grasp what was done, not just click approve.</p></div>
 </div>
 <p class="cite">Bainbridge (1983); Parasuraman and Manzey (2010); Elish (2019); Kwa et al. (2025); Grunde-McLaughlin et al. (2026). Illustration.</p>
-<aside>About 1 min 30. This is the point I care most about for oversight: the human bottleneck.
-On the left: the length of the tasks that frontier agents can complete on their own has doubled roughly every seven months since 2019, according to METR’s measurements on software tasks (Kwa et al. 2025). The flat green line is what one person can read and understand in a day. It does not double.
-On the right, the reviewer’s queue. At first every item is read and understood. Once the agents produce more than the reviewer can absorb, the items keep coming and keep being approved, but fewer and fewer are understood. By the end, about a third were. The rest were stamped.
-Three points.
-This is an old lesson: Bainbridge’s “ironies of automation” (1983). The more capable the automation, the less practice people get, and the harder it is for them to step in when it fails. Automation bias and complacency are well documented (Parasuraman and Manzey 2010).
-Approval is not oversight. A signature on work nobody understood does not give control; it only moves the blame to the person who signed, Elish’s “moral crumple zone” (2019).
-So the goal should be understanding, not validation. Tools that help a person grasp what an agent did, not only click approve. Even that is hard: in a 2026 Microsoft Research study of people checking a computer-use agent, a better interface helped them find errors faster and feel more confident, but did not meaningfully improve their accuracy (Grunde-McLaughlin et al. 2026). This is how we keep human agency in the loop.
-The animation takes about 14 seconds, holds 6 seconds, then loops.</aside>
+<aside>• ~1m30 — The human bottleneck: the oversight issue I worry about most.
+• Left: autonomous task horizon has doubled ~every 7 months on software benchmarks (METR, Kwa et al. 2025). Human reading &amp; comprehension bandwidth stays flat.
+• Right: items keep getting “approved,” while the share actually understood drops.
+• Bainbridge (1983) “ironies of automation”: less hands-on practice makes human intervention harder right when systems fail.
+• Signing what you didn’t understand isn’t oversight — it just creates a liability sponge (Elish 2019).
+• Even better review UIs aren’t magic: Grunde-McLaughlin et al. (2026) found better interfaces sped up error-finding and boosted confidence, without meaningfully raising accuracy.</aside>
 </section>
 <section data-page="7" id="act" class="a" data-transition="fade">
 <img class="bg" data-bg alt="">
 <p class="kicker">Mila · Agentic AI Governance</p>
 <h1 class="side-title">07  What to do</h1>
 <p class="side-sub">No silver bullet</p>
-<p class="side-desc">But there are reasons for hope: it has never been easier to build, try and abandon ideas, and open-weight models help keep a balance of power.</p>
-<h2 class="ttl">No silver bullet: oversight is a practice, with named owners, that is never finished</h2>
+<p class="side-desc">Reasons for optimism: it has never been easier to build and test ideas, and open-weight models help keep power from concentrating.</p>
+<h2 class="ttl">There is no silver bullet — specifying and checking what we want is ongoing human work</h2>
 <iframe class="embed" sandbox="allow-scripts" style="position:absolute;left:700px;top:236px;width:1092px;height:400px" data-doc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;style&gt;
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
@@ -601,10 +593,10 @@ svg{position:absolute;left:0;top:300px}
 .h{font:20px ui-monospace,&quot;SF Mono&quot;,Menlo,Consolas,monospace;fill:#5a5760}
 &lt;/style&gt;
 &lt;div class=&quot;row&quot;&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;i&gt;1&lt;/i&gt;&lt;b&gt;Elicit&lt;/b&gt;&lt;/div&gt;&lt;p&gt;Talk to stakeholders, domain experts and users: what do they want, and what must never happen?&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;i&gt;2&lt;/i&gt;&lt;b&gt;Specify&lt;/b&gt;&lt;/div&gt;&lt;p&gt;Write down the objective, the tools and the limits, who owns each, and what was left out.&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;i&gt;3&lt;/i&gt;&lt;b&gt;Anticipate&lt;/b&gt;&lt;/div&gt;&lt;p&gt;Study how people will actually use the system, to find the gaps before deployment.&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;i&gt;4&lt;/i&gt;&lt;b&gt;Review&lt;/b&gt;&lt;/div&gt;&lt;p&gt;Check outcomes independently, with people who did not build the system.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;i&gt;1&lt;/i&gt;&lt;b&gt;Elicit&lt;/b&gt;&lt;/div&gt;&lt;p&gt;Ask stakeholders, domain experts, and users what they want — and what must never happen.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;i&gt;2&lt;/i&gt;&lt;b&gt;Specify&lt;/b&gt;&lt;/div&gt;&lt;p&gt;Write down the objective, tools, and limits — with a named owner and what you left out.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;i&gt;3&lt;/i&gt;&lt;b&gt;Observe&lt;/b&gt;&lt;/div&gt;&lt;p&gt;Watch how people actually use the system in practice before scaling up permissions.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;n&quot;&gt;&lt;i&gt;4&lt;/i&gt;&lt;b&gt;Review&lt;/b&gt;&lt;/div&gt;&lt;p&gt;Check real-world outcomes independently, with people who didn’t build the system.&lt;/p&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;svg width=&quot;1092&quot; height=&quot;100&quot; viewBox=&quot;0 0 1092 100&quot;&gt;
 &lt;path id=&quot;rp&quot; d=&quot;M966 8 C966 88 940 88 900 88 L192 88 C152 88 126 88 126 22&quot; fill=&quot;none&quot; stroke=&quot;#7e569b&quot; stroke-width=&quot;3&quot; stroke-dasharray=&quot;8 7&quot;/&gt;
@@ -630,15 +622,15 @@ run();
 if(window.IntersectionObserver){var first=1;new IntersectionObserver(function(e){if(e[0].isIntersecting&amp;&amp;!first)run();first=0}).observe(document.body)}
 })();
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
-<div class="sbox in" style="top:664px;--i:2"><p class="sb">Keep technical competence inside the organization and celebrate it; let people explore these tools in the open. Someone must be able to read the work, question the objective and say no.</p></div>
+<div class="sbox in" style="top:664px;--i:2"><p class="sb">We don’t have a finished playbook yet. Keep real technical competence inside the organization and let people explore openly — so people still understand the work well enough to push back.</p></div>
 <p class="cite">Keeney and Raiffa (1976); Friedman and Hendry (2019); Amershi et al. (2019); Bainbridge (1983).</p>
-<aside>About 1 min 15. There is no silver bullet. Much of what the safety community calls alignment is an older problem under a new name: eliciting what people want and specifying the task, which decision analysis and operations research have worked on for decades (Keeney and Raiffa 1976). So what can an organization do?
-One, elicit: talk to stakeholders, domain experts and users before writing the objective. Ask what they want, and also what must never happen.
-Two, specify: write down the objective, the tools and the limits, name who owns each one, and record what was deliberately left out. That is how accountability stays with people instead of dissolving between the business side, IT and the vendor.
-Three, anticipate: study how people will actually use the system, to find the gaps before deployment (Friedman and Hendry 2019; Amershi et al. 2019).
-Four, review: check outcomes independently, with people who did not build the system. And then do it again: the specification is never finished.
-Last, culture: keep technical competence inside the organization and celebrate it, because automation erodes the very skills needed to supervise it (Bainbridge 1983). And let people explore these tools in the open rather than on the side; they will use them either way. Someone in the room must be able to read the work, question the objective and say no.
-To end on hope: it has never been easier to build things, try an idea and drop it when it does not work. The amount of discovery ahead is remarkable. What we need to protect is a balance of power, so that these capabilities are not owned by a handful of companies; open-weight models are part of that.</aside>
+<aside>• ~1m15 — Honestly, we don’t have all the answers yet — especially on jobs, training juniors, and expertise.
+• Much of “alignment” is the classic hard work of preference elicitation &amp; task specification (Keeney &amp; Raiffa 1976):
+  1. Elicit from domain experts, stakeholders, and affected users.
+  2. Specify goals, tools, and boundaries — with a named owner so responsibility doesn’t evaporate across business/IT/vendor.
+  3. Observe real use before expanding permissions (Friedman &amp; Hendry 2019; Amershi et al. 2019).
+  4. Review outcomes independently — and revise as reality pushes back.
+• Culture &amp; optimism: building and exploring ideas has never been easier. Let teams experiment in the open, keep deep competence in-house so people don’t become rubber stamps, and support open-weight models so power doesn’t concentrate in a few providers.</aside>
 </section>
 <section data-page="8" id="refs" class="a refs-page" data-transition="fade">
 <h2 class="rh">References (1/2)</h2>
@@ -699,7 +691,7 @@ To end on hope: it has never been easier to build things, try an idea and drop i
 <h1 class="side-title">A1  Latent loops</h1>
 <p class="side-sub">Looped transformers</p>
 <p class="side-desc">Instead of writing its reasoning out, the model runs the same layers over and over on its internal state. The thinking happens in numbers, not words.</p>
-<h2 class="ttl">Looped transformers reason without words: cheaper, but nothing left to read</h2>
+<h2 class="ttl">Looped transformers reason in numbers rather than words, leaving no text trace to read</h2>
 <iframe class="embed" sandbox="allow-scripts" style="position:absolute;left:700px;top:236px;width:1092px;height:430px" data-doc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;style&gt;
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
